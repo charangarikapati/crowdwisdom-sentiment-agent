@@ -1,0 +1,7 @@
+pandas
+numpy
+yfinance
+vaderSentiment
+scikit-learn
+plotly
+requests
