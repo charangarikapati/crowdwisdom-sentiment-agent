@@ -1,0 +1,7 @@
+data/raw/
+data/*.csv
+data/model_report.json
+*.key
+.env
+__pycache__/
+report/*.png
